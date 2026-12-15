@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" role="img" aria-labelledby="title desc">
+  <title id="title">Sample service image</title>
+  <desc id="desc">A soft green and cream abstract placeholder image for a clinic service.</desc>
+  <rect width="960" height="720" fill="#eaf1e8"/>
+  <circle cx="760" cy="140" r="210" fill="#d2e2d2"/>
+  <circle cx="180" cy="620" r="260" fill="#f5ead8"/>
+  <path d="M350 454c0-87 58-157 130-157s130 70 130 157v59H350z" fill="#fff" opacity=".9"/>
+  <circle cx="480" cy="255" r="82" fill="#fff" opacity=".9"/>
+  <path d="M480 215v80m-40-40h80" stroke="#78a08a" stroke-linecap="round" stroke-width="14"/>
+  <text x="480" y="592" fill="#456b59" font-family="Arial,sans-serif" font-size="30" text-anchor="middle">Replace with your service photo</text>
+</svg>
